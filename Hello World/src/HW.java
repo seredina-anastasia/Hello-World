@@ -8,5 +8,5 @@ class Main {
     }
 
 }
-
+//коммент
 System.out.println("Hello world!");
